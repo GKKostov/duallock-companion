@@ -35,7 +35,7 @@ jobs:
 
       - name: Build debug APK
         run: |
-                 printf "org.gradle.jvmargs=-Xmx3072m -Dfile.encoding=UTF-8\nandroid.useAndroidX=true\nandroid.suppressUnsupportedCompileSdk=35\n" > gradle.properties
+          printf "org.gradle.jvmargs=-Xmx3072m -Dfile.encoding=UTF-8\nandroid.useAndroidX=true\nandroid.suppressUnsupportedCompileSdk=35\n" > gradle.properties
           gradle assembleDebug --no-daemon
 
       - name: Upload Android APK
